@@ -1,43 +1,43 @@
 # Multithreaded MapReduce Sorter
 
-**Course:** Concurrent Programming (CS 4348) — The University of Texas at Dallas
+**Course:** SE 4348 – Operating Systems Concepts — The University of Texas at Dallas
 
 ## Project Description
 
-This project implements a multithreaded string sorting application in Java using concurrency concepts and synchronization primitives. The application demonstrates producer-consumer communication between threads while maintaining a sorted collection of strings during execution.
+This project implements a multithreaded string sorting application in Java using operating systems concepts such as concurrency, thread synchronization, and inter-thread communication. The application demonstrates a producer-consumer workflow where multiple threads coordinate to process and maintain a sorted collection of strings safely and efficiently.
 
-The project was completed using instructor-provided starter code, with the multithreading logic and synchronization mechanisms implemented as part of the assignment.
+The project was completed using instructor-provided starter code, with the multithreading logic, synchronization mechanisms, and concurrent processing functionality implemented as part of the assignment.
 
 ## Project Objectives
 
-* Implement multithreaded programming in Java
-* Apply thread synchronization using Java monitors
-* Coordinate communication between producer and consumer threads
-* Maintain a sorted collection while processing input concurrently
-* Ensure thread-safe execution without race conditions
+* Implement concurrent programming using Java threads
+* Apply synchronization techniques to coordinate multiple threads
+* Demonstrate producer-consumer communication
+* Maintain a thread-safe sorted collection of strings
+* Prevent race conditions during concurrent execution
 
 ## Key Features
 
 * Multithreaded string processing
-* Producer-consumer thread communication
+* Producer-consumer architecture
 * Thread synchronization using `synchronized`, `wait()`, and `notify()`
-* Incremental insertion into a sorted list
-* Concurrent processing using Java Runnable threads
-* Unit testing for correctness
+* Concurrent insertion into a sorted collection
+* Java `Runnable` implementation
+* Automated unit testing
 
 ## Concepts Demonstrated
 
 * Java Threads
-* Runnable Interface
-* Synchronization
-* Producer-Consumer Pattern
-* Thread Communication
-* Mutual Exclusion
 * Concurrent Programming
+* Thread Synchronization
+* Producer-Consumer Pattern
+* Mutual Exclusion
+* Thread Communication
+* Operating Systems Concepts
 
 ## My Contributions
 
-This project was completed using instructor-provided starter code. My work focused on implementing the multithreading functionality, synchronization logic, and concurrent string-sorting behavior while ensuring correct communication between threads.
+This project was completed using instructor-provided starter code. My work focused on implementing the multithreading functionality, synchronization logic, and concurrent string-sorting behavior while ensuring safe communication between producer and consumer threads.
 
 ## Technologies Used
 
@@ -48,7 +48,7 @@ This project was completed using instructor-provided starter code. My work focus
 ## Repository Files
 
 * `LetterSorter.java` — Thread implementation responsible for synchronized string processing
-* `MapReduceStringSort.java` — Main application and multithreading workflow
+* `MapReduceStringSort.java` — Main application and concurrent sorting workflow
 * `src/test/` — Unit tests for functionality and correctness
 * `build.gradle.kts` — Gradle build configuration
 
@@ -81,4 +81,4 @@ Run the test suite:
 
 ## Learning Outcomes
 
-Through this project, I gained hands-on experience with concurrent programming in Java, thread synchronization, and safe communication between multiple threads. The assignment strengthened my understanding of producer-consumer workflows, race condition prevention, and designing thread-safe applications.
+Through this project, I gained hands-on experience with concurrent programming, thread synchronization, and producer-consumer communication in Java. The project strengthened my understanding of operating systems concepts, race condition prevention, and the design of thread-safe applications.
